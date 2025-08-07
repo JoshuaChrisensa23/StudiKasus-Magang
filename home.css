@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    align-items: center;
+    justify-content: center;
+}
+
+.head {
+    background-color: #8000ff;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 10px;
+}
+
+.head h1 {
+    margin: 5px;
+}
+
+#search-form {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0;
+}
+
+#search{
+    border-radius: 16px;
+    width: 250px;
+    background-color: white;
+    height: 70%;
+    border: none;
+    padding: 8px;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    /* align-items: center; */
+    justify-content: center;
+    row-gap: 20px;
+}
+
+.books {
+    background-color: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* width: 300px; */
+    margin: 30px 15px;
+}
+
+#book-list{
+    width: 800px;
+}
+
+#add-book {
+    width: 350px;
+}
+
+#book-form {
+    margin: 0 auto;
+}
+
+.inputer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.inputer label {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.inputer input{
+    background-color: whitesmoke;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+#btn{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-top: 10px;
+}
+
+button {
+    justify-content: end;
+    align-items: center;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #8000ff;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

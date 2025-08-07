@@ -1,0 +1,47 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header class="head">
+        <h1>BOOKSTORE</h1>
+        <form action="" id="search-form">
+            <input type="text" name="search" id="search" placeholder="Cari Buku.....">
+        </form>
+    </header>
+    <main class="container">
+        <section class="books" id="book-list">
+            <div>
+                <h3>Book List</h3>
+                <ul id="list"></ul>
+            </div>
+        </section>
+        <section class="books" id="add-book">
+            <form action="" id="book-form">
+                <div class="inputer">
+                    <label for="">Judul</label>
+                    <input type="text" name="title" id="title" placeholder="Masukan Judul Buku">
+                </div>
+                <div class="inputer">
+                    <label for="">Penulis</label>
+                    <input type="text" name="author" id="author" placeholder="Masukan Penulis">
+                </div>
+                <div class="inputer">
+                    <label for="">Tahun Terbit</label>
+                    <input type="text" name="year" id="year" placeholder="Masukan Tahun Terbit">
+                </div>
+                <div id="btn">
+                    <button type="submit">Add +</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Bookstore</p>
+    </footer>
+    <script src="home.js"></script>
+</body>
+</html>
